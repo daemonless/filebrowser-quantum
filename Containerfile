@@ -54,19 +54,23 @@ RUN if [ -z "${APP_VERSION}" ]; then \
 
 # --- Frontend ---
 # MUST run before `go build`: the backend go:embed's frontend assets.
-# Assets embed into backend/internal/web/embed/* (v2.x) or backend/http/embed/* (v1.5.x).
-# Use `npm run build` (NOT `build:docker`) — build:docker emits only the
-# on-disk dist path, leaving embed/ empty.
+# Assets embed into backend/internal/web/dist/* (v2.2+, copied from frontend/dist
+# like upstream `make embed-frontend`), backend/internal/web/embed/* (v2.0-v2.1),
+# or backend/http/embed/* (v1.5.x).
 # `npm ci` against the committed lockfile, not upstream's `npm i`, which can
 # silently update it.
 WORKDIR /src/frontend
 RUN npm ci --no-audit --no-fund
-RUN mkdir -p /src/backend/http/embed /src/backend/internal/web/embed && npm run build
+RUN mkdir -p /src/backend/http/embed /src/backend/internal/web/embed && \
+    npm run build && \
+    if [ -d /src/frontend/dist ] && [ -d /src/backend/internal/web/dist ]; then \
+      cp -R /src/frontend/dist/. /src/backend/internal/web/dist/; \
+    fi
 
 # Drift guard: if upstream renames the embed target, `go build` would still
 # succeed against a stale or empty embed dir and ship a blank UI.
-RUN test -n "$(find /src/backend -type f -name '*.html' -path '*/embed/*' -print -quit)" || \
-      { echo "EMBED DRIFT: no HTML in backend embed directory after 'npm run build'"; exit 1; }
+RUN test -n "$(find /src/backend -type f -name '*.html' \( -path '*/embed/*' -o -path '*/internal/web/dist/*' \) -print -quit)" || \
+      { echo "EMBED DRIFT: no HTML in backend embed/dist directory after 'npm run build'"; exit 1; }
 
 # --- Backend ---
 # CGO_ENABLED=0 is deliberate and load-bearing:
