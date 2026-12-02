@@ -27,10 +27,10 @@ ARG APP_VERSION
 ARG UPSTREAM_URL
 ARG UPSTREAM_JQ
 
-# go127 matches backend/go.mod (`go 1.27.0`); node22 matches upstream's
-# `FROM node:jod-slim` (22.x LTS). No C compiler: the build is CGO_ENABLED=0.
+# go127 matches backend/go.mod (`go 1.27.0`); node24 satisfies frontend/package.json
+# (`"node": "^24.15.0 || >=26.0.0"`). No C compiler: the build is CGO_ENABLED=0.
 RUN pkg update && \
-    pkg install -y go127 node22 npm-node22 git-tiny && \
+    pkg install -y go127 node24 npm-node24 git-tiny && \
     pkg clean -ay && \
     rm -rf /var/cache/pkg/* /var/db/pkg/repos/*
 
