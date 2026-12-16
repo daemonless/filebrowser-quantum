@@ -18,13 +18,8 @@ Self-hosted web file manager with fast indexed search, granular share controls, 
 | **Source** | [https://github.com/gtsteffaniak/filebrowser](https://github.com/gtsteffaniak/filebrowser) |
 | **Website** | [https://filebrowserquantum.com](https://filebrowserquantum.com) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `latest` | Stable release (*-stable) built from upstream source. | Most users — recommended. |
-| `beta` | Beta release (*-beta) built from upstream source. | Alternative build. |
-
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -114,6 +109,14 @@ Save the files above, then run `appjail-director up`.
 >
 > To avoid exposing ports, just remove the `expose` option in your `appjail-director.yml` or from your command-line arguments.
 
+### Fjord
+
+Install and manage **FileBrowser Quantum** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install filebrowser-quantum
+```
+
 ### Bastille
 
 > [!WARNING]
@@ -161,6 +164,12 @@ Open `http://<server>:8080` from another machine (the server's own browser can't
 | Port | Protocol | Description |
 |------|----------|-------------|
 | `8080` | TCP |  |
+
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `latest` | Stable release (*-stable) built from upstream source. | Most users — recommended. |
+| `beta` | Beta release (*-beta) built from upstream source. | Alternative build. |
 
 **Architectures:** amd64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
