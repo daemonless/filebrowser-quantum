@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T12:08:17Z",
+  "generated": "2026-12-22T08:16:11Z",
   "image": "filebrowser-quantum",
   "tags": {
     "beta": {
@@ -754,9 +754,9 @@
       }
     },
     "latest": {
-      "app_version": "2.1.0-stable",
+      "app_version": "2.1.1-stable",
       "arch": "amd64",
-      "generated": "2026-12-16T10:38:19Z",
+      "generated": "2026-12-22T08:15:33Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1065,17 +1065,17 @@
           {
             "name": "github.com/boombuler/barcode",
             "purl": "",
-            "version": "v1.1.0"
+            "version": "v1.2.0"
           },
           {
             "name": "github.com/coreos/go-oidc/v3",
             "purl": "",
-            "version": "v3.21.0"
+            "version": "v3.22.0"
           },
           {
             "name": "github.com/coreos/go-systemd/v22",
             "purl": "",
-            "version": "v22.7.0"
+            "version": "v22.8.0"
           },
           {
             "name": "github.com/dhowden/tag",
@@ -1115,7 +1115,7 @@
           {
             "name": "github.com/gabriel-vasile/mimetype",
             "purl": "",
-            "version": "v1.4.16"
+            "version": "v1.4.17"
           },
           {
             "name": "github.com/go-asn1-ber/asn1-ber",
@@ -1138,54 +1138,64 @@
             "version": "v3.4.15"
           },
           {
+            "name": "github.com/go-openapi/core/json",
+            "purl": "",
+            "version": "v0.0.5"
+          },
+          {
+            "name": "github.com/go-openapi/go-yaml",
+            "purl": "",
+            "version": "v0.0.8"
+          },
+          {
             "name": "github.com/go-openapi/jsonpointer",
             "purl": "",
-            "version": "v1.0.3"
+            "version": "v1.0.4"
           },
           {
             "name": "github.com/go-openapi/jsonreference",
             "purl": "",
-            "version": "v1.0.3"
+            "version": "v1.0.4"
           },
           {
             "name": "github.com/go-openapi/spec",
             "purl": "",
-            "version": "v1.0.1"
+            "version": "v1.0.4"
           },
           {
             "name": "github.com/go-openapi/swag/conv",
             "purl": "",
-            "version": "v0.29.2"
+            "version": "v0.31.0"
           },
           {
             "name": "github.com/go-openapi/swag/jsonutils",
             "purl": "",
-            "version": "v0.29.2"
+            "version": "v0.31.0"
           },
           {
             "name": "github.com/go-openapi/swag/loading",
             "purl": "",
-            "version": "v0.29.2"
+            "version": "v0.31.0"
           },
           {
             "name": "github.com/go-openapi/swag/pools",
             "purl": "",
-            "version": "v0.29.2"
+            "version": "v0.31.0"
           },
           {
             "name": "github.com/go-openapi/swag/stringutils",
             "purl": "",
-            "version": "v0.29.2"
+            "version": "v0.31.0"
           },
           {
             "name": "github.com/go-openapi/swag/typeutils",
             "purl": "",
-            "version": "v0.29.2"
+            "version": "v0.31.0"
           },
           {
             "name": "github.com/go-openapi/swag/yamlutils",
             "purl": "",
-            "version": "v0.29.2"
+            "version": "v0.31.0"
           },
           {
             "name": "github.com/go-playground/locales",
@@ -1205,7 +1215,7 @@
           {
             "name": "github.com/go-viper/mapstructure/v2",
             "purl": "",
-            "version": "v2.5.0"
+            "version": "v2.6.0"
           },
           {
             "name": "github.com/go-webauthn/webauthn",
@@ -1230,12 +1240,12 @@
           {
             "name": "github.com/golang-jwt/jwt/v5",
             "purl": "",
-            "version": "v5.3.1"
+            "version": "v5.4.0"
           },
           {
             "name": "github.com/golang/geo",
             "purl": "",
-            "version": "v0.0.0-20261106073233-5e8d6967632a"
+            "version": "v0.0.0-20261221175309-8b2a2357aafe"
           },
           {
             "name": "github.com/google/go-tpm",
@@ -1255,12 +1265,12 @@
           {
             "name": "github.com/gtsteffaniak/go-cache",
             "purl": "",
-            "version": "v1.1.0"
+            "version": "v1.1.1"
           },
           {
             "name": "github.com/gtsteffaniak/go-ffmpeg",
             "purl": "",
-            "version": "v1.6.2"
+            "version": "v1.9.0"
           },
           {
             "name": "github.com/gtsteffaniak/go-logger",
@@ -1280,7 +1290,12 @@
           {
             "name": "github.com/kovidgoyal/imaging",
             "purl": "",
-            "version": "v1.9.0"
+            "version": "v1.10.1"
+          },
+          {
+            "name": "github.com/kovidgoyal/jxl",
+            "purl": "",
+            "version": "v0.0.0-20261221082836-493582abae12"
           },
           {
             "name": "github.com/leodido/go-urn",
@@ -1295,7 +1310,7 @@
           {
             "name": "github.com/ncruces/go-strftime",
             "purl": "",
-            "version": "v1.1.0"
+            "version": "v1.2.2"
           },
           {
             "name": "github.com/philhofer/fwd",
@@ -1350,7 +1365,7 @@
           {
             "name": "go.etcd.io/bbolt",
             "purl": "",
-            "version": "v1.5.0"
+            "version": "v1.5.1"
           },
           {
             "name": "go.yaml.in/yaml/v3",
@@ -1360,22 +1375,22 @@
           {
             "name": "golang.org/x/crypto",
             "purl": "",
-            "version": "v0.59.0"
+            "version": "v0.62.0"
           },
           {
             "name": "golang.org/x/image",
             "purl": "",
-            "version": "v0.48.0"
+            "version": "v0.49.0"
           },
           {
             "name": "golang.org/x/mod",
             "purl": "",
-            "version": "v0.43.0"
+            "version": "v0.44.0"
           },
           {
             "name": "golang.org/x/net",
             "purl": "",
-            "version": "v0.63.0"
+            "version": "v0.65.0"
           },
           {
             "name": "golang.org/x/oauth2",
@@ -1390,17 +1405,17 @@
           {
             "name": "golang.org/x/sys",
             "purl": "",
-            "version": "v0.50.0"
+            "version": "v0.51.0"
           },
           {
             "name": "golang.org/x/term",
             "purl": "",
-            "version": "v0.48.0"
+            "version": "v0.49.0"
           },
           {
             "name": "golang.org/x/text",
             "purl": "",
-            "version": "v0.44.0"
+            "version": "v0.45.0"
           },
           {
             "name": "golang.org/x/time",
@@ -1410,7 +1425,7 @@
           {
             "name": "golang.org/x/tools",
             "purl": "",
-            "version": "v0.53.0"
+            "version": "v0.54.0"
           },
           {
             "name": "gopkg.in/yaml.v2",
@@ -1425,7 +1440,7 @@
           {
             "name": "modernc.org/libc",
             "purl": "",
-            "version": "v1.82.5"
+            "version": "v1.83.3"
           },
           {
             "name": "modernc.org/mathutil",
@@ -1435,12 +1450,12 @@
           {
             "name": "modernc.org/memory",
             "purl": "",
-            "version": "v1.13.0"
+            "version": "v1.13.2"
           },
           {
             "name": "modernc.org/sqlite",
             "purl": "",
-            "version": "v1.62.0"
+            "version": "v1.64.0"
           },
           {
             "name": "stdlib",
@@ -1459,14 +1474,14 @@
       "summary": {
         "dotnet": 0,
         "freebsd": 40,
-        "go": 81,
+        "go": 84,
         "java": 0,
         "node": 0,
         "php": 0,
         "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 121
+        "total": 124
       }
     }
   }
