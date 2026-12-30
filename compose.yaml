@@ -4,7 +4,7 @@ x-daemonless:
   class: "service"
   title: "FileBrowser Quantum"
   icon: ":material-folder-network:"  # https://pictogrammers.com/library/mdi/
-  category: "Utilities"
+  category: "Storage & Backup"
   description: "Self-hosted web file manager with fast indexed search, granular share controls, and modern authentication (OIDC, LDAP, 2FA)."
   upstream_url: "https://github.com/gtsteffaniak/filebrowser"
   web_url: "https://filebrowserquantum.com"

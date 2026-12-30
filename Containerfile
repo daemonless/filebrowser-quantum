@@ -4,7 +4,7 @@
 # Source: Containerfile.j2
 # --------------------------------------------------------------------------
 
-ARG BASE_VERSION=15.1
+ARG BASE_VERSION=15
 
 # Upstream ships *-stable and *-beta lines, neither marked prerelease, so the lookup
 # filters by tag suffix. The beta variant overrides UPSTREAM_JQ to follow *-beta.
@@ -20,7 +20,7 @@ ARG UPSTREAM_JQ="[.[] | select(.prerelease == false) | .tag_name | select(endswi
 # "No packages available to install matching 'go127'". Only the builder needs
 # this; the runtime stage stays on the default branch.
 # ---------------------------------------------------------------------------
-ARG BUILDER_BASE_VERSION=15.1-latest
+ARG BUILDER_BASE_VERSION=15-latest
 FROM ghcr.io/daemonless/base-exec:${BUILDER_BASE_VERSION} AS builder
 
 ARG APP_VERSION
@@ -120,7 +120,7 @@ LABEL org.opencontainers.image.title="FileBrowser Quantum" \
       org.opencontainers.image.licenses="Apache-2.0" \
       org.opencontainers.image.vendor="daemonless" \
       org.opencontainers.image.authors="daemonless" \
-      io.daemonless.category="Utilities" \
+      io.daemonless.category="Storage & Backup" \
       io.daemonless.port="8080" \
       io.daemonless.volumes="/config,/srv" \
       io.daemonless.arch="${FREEBSD_ARCH}" \
